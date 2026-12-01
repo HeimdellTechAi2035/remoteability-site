@@ -126,4 +126,5 @@
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
+  <url><loc>https://remoteability.org.uk/donate.html</loc></url>
 </urlset>
